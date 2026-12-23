@@ -24,7 +24,7 @@ def build_line() -> str:
     """
     line = (
         "My resolution was 'no spending on takeout.' "
-        "I broke it ordering a salad to celebrate not spending on takeout."
+        "I broke it ordering takeout to celebrate finishing my grocery list app."
     )
     return line
 
